@@ -13,12 +13,12 @@
 
 [Have Yourself a Merry Little Christmas (1957)](https://youtu.be/-tJtsKngXJU?si=xpALkX8EFG_yiZCE) - очень тёплая и известная песня.
 
-[I’ll Be Home for Christmas» (1957)](https://youtu.be/Ef-cIXtIZeM?si=tRmtamzBdIveWqdE) - это вообще военная песня, в которой солдат мечтает быть дома к Рождеству.
-Песня грустная, на самом деле (как [Happy New Year](https://youtu.be/3Uo0JAUWijM?si=WMArDf1UlKeuOyOE) от [ABBA](https://en.wikipedia.org/wiki/ABBA) - если вслушаться, это же драмма!
+[I’ll Be Home for Christmas (1957)](https://youtu.be/Ef-cIXtIZeM?si=tRmtamzBdIveWqdE) - это вообще военная песня, в которой солдат мечтает быть дома к Рождеству.
+Песня грустная, на самом деле (как [Happy New Year](https://youtu.be/3Uo0JAUWijM?si=WMArDf1UlKeuOyOE) от [ABBA](https://en.wikipedia.org/wiki/ABBA) - если вслушаться, это же драма!)
 
-[The Christmas Song» (1957)](https://youtu.be/HJoPUj4lyS4?si=HqrJNdTFrzxqysFG) - тёплое, бархатное, неторопливое исполнение.
+[The Christmas Song (1957)](https://youtu.be/HJoPUj4lyS4?si=HqrJNdTFrzxqysFG) - тёплое, бархатное, неторопливое исполнение.
 
-[Santa Claus Is Comin’ to Town» (1964)](https://youtu.be/rHKn6N-1_EY?si=zhAQoMRdVWJcsfG5) - ещё одна известная песня, которую исполняли многие.
+[Santa Claus Is Comin’ to Town (1964)](https://youtu.be/rHKn6N-1_EY?si=zhAQoMRdVWJcsfG5) - ещё одна известная песня, которую исполняли многие.
 Мне нравится, как Синатра принёс крутые свинговые ноты в рождественскую песню.
 
 [Let It Snow! Let It Snow! Let It Snow! (1959)](https://youtu.be/sE3uRRFVsmc?si=-gNohe7Z4fFHfixq) - я до этого делился версией Дина Мартина, но лично мне версия Синатры нравится больше.
